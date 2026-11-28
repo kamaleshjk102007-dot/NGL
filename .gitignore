@@ -1,0 +1,28 @@
+# Dependencies
+node_modules
+.pnp
+.pnp.js
+
+# Next.js build output
+.next/
+out/
+
+# Production build artifacts
+build
+dist
+
+# SQLite local database files (so cloud creates its own or starts clean)
+# ngl_data.db*
+
+# Debug logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Environment files
+.env*.local
+.env
+
+# OS Files
+.DS_Store
+Thumbs.db
