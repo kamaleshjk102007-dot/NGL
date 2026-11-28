@@ -202,7 +202,9 @@ export default function SenderPage({ params }: SenderPageProps) {
         </p>
 
         <a
-          href="/inbox"
+          href="https://play.google.com/store/apps/details?id=com.nglreactnative"
+          target="_blank"
+          rel="noopener noreferrer"
           className="w-full py-4 rounded-full bg-black hover:bg-neutral-900 active:scale-[0.98] text-white font-black text-[16px] text-center shadow-xl transition"
         >
           Get your own messages!

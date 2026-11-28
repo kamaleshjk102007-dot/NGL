@@ -48,12 +48,14 @@ export default function SentPage({ searchParams }: SentPageProps) {
         </p>
 
         {/* Big Black Button: Get your own messages! */}
-        <Link
-          href="/inbox"
+        <a
+          href="https://play.google.com/store/apps/details?id=com.nglreactnative"
+          target="_blank"
+          rel="noopener noreferrer"
           className="mt-8 w-full py-4 rounded-full bg-black hover:bg-neutral-900 active:scale-[0.98] text-white font-black text-[16px] text-center shadow-2xl transition"
         >
           Get your own messages!
-        </Link>
+        </a>
 
         {/* Underlined White Text: Send another message */}
         <Link
